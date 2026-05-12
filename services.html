@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- HEAD — Meta, Fonts, Stylesheet -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Services — Simbus Technologies</title>
+  <meta name="description" content="Kinaxis Maestro and Databricks implementation, AMS and Expert Pod services.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION — Sticky top bar, logo, links, CTA, hamburger -->
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <img src="assets/image.png" alt="Simbus Technologies">
+    </a>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">Who We Are</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Talk to Experts</a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    <button class="nav-ham" aria-label="Open navigation menu" onclick="document.getElementById('navlinks').classList.toggle('open')">&#9776;</button>
+  </nav>
+
+  <!-- HERO — Dark blue, centered headline + CTA buttons -->
+  <section class="sv-hero">
+    <div class="eyebrow" style="color:rgba(255,255,255,.65)">Our Services</div>
+    <h1>Expert Services on World-Class Platforms</h1>
+    <p>Flexible, outcome-driven engagement models built around your business priorities &mdash; from rapid implementation to ongoing managed services.</p>
+    <div class="btn-group" style="justify-content:center">
+      <a href="contact.html" class="btn-white">Schedule a Consultation &rarr;</a>
+      <a href="contact.html" class="btn-wout">Talk to an Expert</a>
+    </div>
+  </section>
+
+  <!-- KINAXIS MAESTRO — 4 delivery cards, impact metrics, use cases -->
+  <section class="sec" id="kinaxis">
+    <div class="eyebrow">Kinaxis Maestro</div>
+    <h2 class="sh2">Orchestrate Smarter, Faster Supply Chains</h2>
+    <p class="slead">Enable real-time, connected supply chain planning with expert-led implementation, support, and optimization on Kinaxis Maestro.</p>
+
+    <!-- Feature tags -->
+    <div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:14px">
+      <span class="tag">&#10003; Real-time orchestration</span>
+      <span class="tag">&#10003; End-to-end visibility</span>
+      <span class="tag">&#10003; Scenario simulation</span>
+      <span class="tag">&#10003; Faster time-to-value</span>
+    </div>
+
+    <!-- 4 delivery cards (2-col grid) -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:36px">
+
+      <!-- Card 1: Implementation Recovery -->
+      <div class="dc">
+        <span class="dc-badge">Implementation Recovery</span>
+        <div class="dc-title">Reviving Failed or Stalled Kinaxis Deployments</div>
+        <div class="dc-sub">Go-live delays, configuration gaps, integration failures, or low user adoption? We diagnose, remediate, and recover.</div>
+        <ul class="chk">
+          <li>Deep-dive diagnostic of configuration, data readiness, integration health &amp; adoption gaps</li>
+          <li>Root cause analysis and a prioritised fix roadmap</li>
+          <li>Targeted re-implementation: correct configurations, rebuilt integrations, fixed data quality</li>
+          <li>Guided adoption through 2&ndash;3 live planning cycles with hands-on enablement</li>
+        </ul>
+        <div class="cm">Fixed-price diagnostic &middot; Variable-price remediation &middot; Exit clauses protect your downside</div>
+      </div>
+
+      <!-- Card 2: AMS -->
+      <div class="dc">
+        <span class="dc-badge">AMS</span>
+        <div class="dc-title">Application Management Services</div>
+        <div class="dc-sub">Proactive, Outcome-Driven Kinaxis Support. Beyond break-fix &mdash; continuous improvement, proactive monitoring.</div>
+        <ul class="chk">
+          <li>L2/L3 functional and technical support with SLA-bound response &amp; resolution</li>
+          <li>16x5 standard support; 24x7 on-call for P1 incidents</li>
+          <li>Monthly root cause analysis and proactive monitoring</li>
+          <li>Shift-left strategy targeting 25% reduction in L1 ticket volume within 6 months</li>
+        </ul>
+        <div class="cm">T&amp;M or ticket-based &middot; Dedicated KAM &middot; Monthly SLA dashboards</div>
+      </div>
+
+      <!-- Card 3: Value Realisation -->
+      <div class="dc">
+        <span class="dc-badge">Value Realisation</span>
+        <div class="dc-title">Change Management &amp; Value Realisation</div>
+        <div class="dc-sub">Platform live but forecast accuracy unchanged? Planners still on spreadsheets? We specialise in closing the ROI gap.</div>
+        <ul class="chk">
+          <li>Adoption audit: actual vs. intended Kinaxis feature usage</li>
+          <li>Configuration corrections aligned to real-world planning workflows</li>
+          <li>Hands-on enablement through 2&ndash;3 live planning cycles</li>
+          <li>Activation of underutilised features: scenario planning, scorecards, what-if analysis</li>
+        </ul>
+        <div style="display:flex;gap:8px;margin:10px 0;flex-wrap:wrap">
+          <span class="tag">+15-20% forecast accuracy</span>
+          <span class="tag">-15% inventory</span>
+          <span class="tag">+20% planning efficiency</span>
+        </div>
+        <div class="cm">Outcome-linked sprints &middot; Shared risk-reward commercials</div>
+      </div>
+
+      <!-- Card 4: Kinaxis + Databricks -->
+      <div class="dc">
+        <span class="dc-badge">Kinaxis + Databricks</span>
+        <div class="dc-title">Kinaxis + Databricks Integration</div>
+        <div class="dc-sub">Clean Data Powers Better Planning Decisions. Fix the data foundation that underpins planning accuracy.</div>
+        <ul class="chk">
+          <li>Databricks-powered data quality pipelines detecting and fixing master data issues before they reach Kinaxis</li>
+          <li>Automated ETL from ERP and source systems into Kinaxis via Databricks</li>
+          <li>Advanced analytics layer enabling predictive insights &amp; Maestro AI agent deployment</li>
+        </ul>
+        <div class="cm">&#11088; One of very few partners with deep expertise across both Kinaxis and Databricks</div>
+      </div>
+
+    </div>
+
+    <!-- Impact metrics: 4 numbers -->
+    <div class="imp-grid">
+      <div class="imp-c"><div class="imp-n">+23%</div><div class="imp-l">Better Forecast Accuracy</div></div>
+      <div class="imp-c"><div class="imp-n">-18%</div><div class="imp-l">Inventory Cost Reduction</div></div>
+      <div class="imp-c"><div class="imp-n">+31%</div><div class="imp-l">Faster Planning Cycles</div></div>
+      <div class="imp-c"><div class="imp-n">3x</div><div class="imp-l">Disruption Response Speed</div></div>
+    </div>
+
+    <!-- Use cases grid -->
+    <div style="margin-top:36px">
+      <div class="eyebrow">Use Cases</div>
+      <h3 style="font-weight:700;color:#0a1929;margin-bottom:14px">Where We Deliver</h3>
+      <div class="uc-grid">
+        <div class="uc">&#128202; Demand &amp; supply planning</div>
+        <div class="uc">&#128197; S&amp;OP / IBP enablement</div>
+        <div class="uc">&#128230; Inventory optimization</div>
+        <div class="uc">&#128284; Supply chain control tower</div>
+        <div class="uc">&#128302; Disruption planning</div>
+        <div class="uc">&#9889; Real-time orchestration</div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- DATABRICKS — 4 service cards + impact metrics -->
+  <section class="sec sec-alt" id="databricks">
+    <div class="eyebrow">Databricks</div>
+    <h2 class="sh2">Transform Your Data into a Strategic Advantage</h2>
+    <p class="slead">Design, build, and scale modern data platforms with expert-led implementation and optimization of Databricks.</p>
+
+    <!-- Feature tags -->
+    <div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:14px">
+      <span class="tag">&#10003; Lakehouse architecture (Medallion)</span>
+      <span class="tag">&#10003; High-performance pipelines</span>
+      <span class="tag">&#10003; ML, AI &amp; real-time analytics</span>
+      <span class="tag">&#10003; Cost-optimized platform</span>
+    </div>
+
+    <!-- 4 service cards (auto-fit grid) -->
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:36px">
+
+      <div class="dc">
+        <span class="dc-badge">Modular Deployments</span>
+        <div class="dc-title">Partial Implementation</div>
+        <ul class="chk" style="margin-top:10px">
+          <li>Modular implementation (ingestion, transformation, reporting)</li>
+          <li>Lakehouse architecture (Medallion setup)</li>
+          <li>Integration with existing data sources</li>
+          <li>Scalable foundation for future expansion</li>
+        </ul>
+        <div class="cm">Outcome: Faster time-to-value with reduced risk</div>
+      </div>
+
+      <div class="dc">
+        <span class="dc-badge">AMS</span>
+        <div class="dc-title">Application Maintenance &amp; Support</div>
+        <ul class="chk" style="margin-top:10px">
+          <li>L1, L2, L3 support services</li>
+          <li>Pipeline monitoring &amp; issue resolution</li>
+          <li>Job failure handling &amp; performance tracking</li>
+          <li>SLA-driven support &amp; maintenance</li>
+        </ul>
+        <div class="cm">Outcome: Stable platform with minimal disruptions</div>
+      </div>
+
+      <div class="dc">
+        <span class="dc-badge">Continuous Evolution</span>
+        <div class="dc-title">Enhancements &amp; Platform Upgrades</div>
+        <ul class="chk" style="margin-top:10px">
+          <li>Pipeline enhancements &amp; optimization</li>
+          <li>Workflow &amp; performance improvements</li>
+          <li>Runtime upgrades &amp; feature adoption</li>
+          <li>Data model &amp; architecture enhancements</li>
+        </ul>
+        <div class="cm">Outcome: Improved efficiency and a future-ready platform</div>
+      </div>
+
+      <div class="dc">
+        <span class="dc-badge">Rapid Deployment Pods</span>
+        <div class="dc-title">Expert Pods</div>
+        <ul class="chk" style="margin-top:10px">
+          <li>On-demand data engineers &amp; platform experts</li>
+          <li>Flexible pod-based engagement</li>
+          <li>Rapid development &amp; deployment support</li>
+          <li>Full data engineering expertise</li>
+        </ul>
+        <div class="cm">Outcome: Faster execution with expert-driven delivery</div>
+      </div>
+
+    </div>
+
+    <!-- Impact metrics: 4 numbers -->
+    <div class="imp-grid">
+      <div class="imp-c"><div class="imp-n">40%</div><div class="imp-l">Faster Data Processing</div></div>
+      <div class="imp-c"><div class="imp-n">25%</div><div class="imp-l">Cost Reduction</div></div>
+      <div class="imp-c"><div class="imp-n">99.9%</div><div class="imp-l">Data Reliability</div></div>
+      <div class="imp-c"><div class="imp-n">5x</div><div class="imp-l">Faster Insights</div></div>
+    </div>
+
+  </section>
+
+  <!-- CTA — Dark blue, final call to action -->
+  <section class="cta-dark">
+    <div class="eyebrow">Ready to Transform?</div>
+    <h2 class="sh2">Partner with the Right Experts. See Results That Matter.</h2>
+    <p class="slead">Whether Kinaxis Maestro or Databricks &mdash; we bring outcome-linked delivery, senior named consultants, and transparent commercials.</p>
+    <div class="btn-group" style="justify-content:center">
+      <a href="contact.html" class="btn-white">Schedule a Consultation &rarr;</a>
+      <a href="contact.html" class="btn-wout">Talk to an Expert</a>
+    </div>
+  </section>
+
+  <!-- FOOTER — Logo, nav columns, contact info, copyright -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><img src="assets/image.png" alt="Simbus Technologies"></div>
+        <p class="footer-desc">A global consulting and technology partner helping enterprises modernize their supply chain and data ecosystems.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html">Kinaxis Maestro Services</a></li>
+          <li><a href="services.html">Databricks Services</a></li>
+          <li><a href="services.html">Supply Chain Planning</a></li>
+          <li><a href="services.html">Data Engineering</a></li>
+          <li><a href="services.html">AI &amp; Analytics</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:sales@simbustech.com">sales@simbustech.com</a></li>
+          <li><a href="tel:+918310047700">+91 8310047700</a></li>
+          <li><a href="contact.html">Bangalore, India</a></li>
+          <li><a href="contact.html">Atlanta, USA</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <ul><li><a href="privacy.html">Privacy Policy</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Simbus Technologies. All rights reserved. Bangalore &middot; Atlanta</div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>

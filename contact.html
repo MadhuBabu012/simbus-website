@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- HEAD — Meta, Fonts, Stylesheet -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Contact Us — Simbus Technologies</title>
+  <meta name="description" content="Get in touch with Simbus Technologies. Bangalore and Atlanta offices.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION — Sticky top bar, logo, links, CTA, hamburger -->
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <img src="assets/image.png" alt="Simbus Technologies">
+    </a>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">Who We Are</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contact.html" class="active">Contact Us</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Talk to Experts</a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    <button class="nav-ham" aria-label="Open navigation menu" onclick="document.getElementById('navlinks').classList.toggle('open')">&#9776;</button>
+  </nav>
+
+  <!-- HERO — Dark blue, centered headline (no buttons) -->
+  <section class="ch">
+    <div class="eyebrow" style="color:rgba(255,255,255,.65)">Contact Us</div>
+    <h1>Let&apos;s Connect</h1>
+    <p>Ready to transform your supply chain and data strategy? Reach out to our team of experts and let&apos;s start the conversation.</p>
+  </section>
+
+  <!-- CONTACT SECTION — Info cards + form + why us + direct contact box + FAQ -->
+  <section class="sec">
+
+    <!-- 4 location/contact info cards -->
+    <div class="ci-g">
+      <div class="ci-c">
+        <div class="ico">&#127470;&#127475;</div>
+        <h4>Bangalore, India</h4>
+        <p>Headquarters &middot; India Operations Hub</p>
+      </div>
+      <div class="ci-c">
+        <div class="ico">&#128231;</div>
+        <h4>Email Us</h4>
+        <a href="mailto:sales@simbustech.com">sales@simbustech.com</a>
+        <p style="margin-top:4px">General &amp; Sales Enquiries</p>
+      </div>
+      <div class="ci-c">
+        <div class="ico">&#127482;&#127480;</div>
+        <h4>Atlanta, USA</h4>
+        <p>North America Office &middot; Americas Operations</p>
+      </div>
+      <div class="ci-c">
+        <div class="ico">&#128222;</div>
+        <h4>Phone</h4>
+        <a href="tel:+918310047700">+91 8310047700</a>
+      </div>
+    </div>
+
+    <!-- 2-col layout: form left, why-us + direct contact right -->
+    <div class="cl">
+
+      <!-- Left: Contact form — js/main.js handles submit feedback (no backend) -->
+      <div class="fw">
+        <h2>Get in Touch Today</h2>
+        <p>Fill in the form and one of our experts will get back to you within 24 hours.</p>
+        <div class="fr">
+          <div class="fg"><label>First Name *</label><input type="text" placeholder="First name"></div>
+          <div class="fg"><label>Last Name *</label><input type="text" placeholder="Last name"></div>
+        </div>
+        <div class="fg"><label>Work Email *</label><input type="email" placeholder="your@company.com"></div>
+        <div class="fg"><label>Company Name *</label><input type="text" placeholder="Company name"></div>
+        <div class="fg"><label>Phone Number</label><input type="tel" placeholder="+91 XXXXXXXXXX"></div>
+        <div class="fg">
+          <label>Area of Interest</label>
+          <select>
+            <option value="">Select a service area</option>
+            <option>Kinaxis Maestro &mdash; Implementation</option>
+            <option>Kinaxis Maestro &mdash; AMS &amp; Support</option>
+            <option>Kinaxis Maestro &mdash; Expert Pod</option>
+            <option>Databricks &mdash; Implementation</option>
+            <option>Databricks &mdash; AMS &amp; Support</option>
+            <option>Databricks &mdash; Expert Pod</option>
+            <option>Supply Chain Planning</option>
+            <option>Data Engineering &amp; Analytics</option>
+            <option>AI &amp; Advanced Analytics</option>
+            <option>General Enquiry</option>
+          </select>
+        </div>
+        <div class="fg"><label>Message *</label><textarea placeholder="Tell us about your challenge or requirement..."></textarea></div>
+        <button class="fs" type="button">Send Message &rarr;</button>
+      </div>
+
+      <!-- Right: Why talk to us cards + direct contact box -->
+      <div>
+
+        <!-- 2x2 grid of why-us cards -->
+        <div class="wg">
+          <div class="wc">
+            <div class="wi">&#9889;</div>
+            <h4>Fast Response</h4>
+            <p>Our team responds to all enquiries within 24 hours</p>
+          </div>
+          <div class="wc">
+            <div class="wi">&#127919;</div>
+            <h4>Expert Consultation</h4>
+            <p>Speak directly with certified Kinaxis and Databricks specialists</p>
+          </div>
+          <div class="wc">
+            <div class="wi">&#128203;</div>
+            <h4>No-Obligation Assessment</h4>
+            <p>Get a free initial assessment of your supply chain or data challenges</p>
+          </div>
+          <div class="wc">
+            <div class="wi">&#127758;</div>
+            <h4>Global Delivery</h4>
+            <p>Teams in India and USA delivering across time zones</p>
+          </div>
+        </div>
+
+        <!-- Direct contact details box -->
+        <div class="db">
+          <h3>Prefer to Reach Out Directly?</h3>
+          <div class="dr">
+            <div class="di">&#9993;</div>
+            <div><div class="dl">Email</div><div class="dv"><a href="mailto:sales@simbustech.com">sales@simbustech.com</a></div></div>
+          </div>
+          <div class="dr">
+            <div class="di">&#128222;</div>
+            <div><div class="dl">Phone (India)</div><div class="dv"><a href="tel:+918310047700">+91 8310047700</a></div></div>
+          </div>
+          <div class="dr">
+            <div class="di">&#128205;</div>
+            <div><div class="dl">Headquarters</div><div class="dv">Bangalore, India</div></div>
+          </div>
+          <div class="dr">
+            <div class="di">&#128205;</div>
+            <div><div class="dl">North America</div><div class="dv">Atlanta, USA</div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FAQ — 5 questions -->
+  <section class="sec sec-alt">
+    <div class="center">
+      <div class="eyebrow">FAQ</div>
+      <h2 class="sh2">Common Questions</h2>
+    </div>
+    <div style="max-width:780px;margin:34px auto 0">
+      <div class="faq-i">
+        <div class="faq-q">How quickly can you start an engagement?</div>
+        <div class="faq-a">We can typically onboard and start a project within 1&ndash;2 weeks of contract signature. Our Expert Pod model allows for even faster deployment when urgency requires it.</div>
+      </div>
+      <div class="faq-i">
+        <div class="faq-q">Do you offer fixed-price or time &amp; materials engagements?</div>
+        <div class="faq-a">We offer flexible engagement models including fixed-price projects, time &amp; materials, managed services (AMS), and our Expert Pod model &mdash; whichever aligns best to your business needs.</div>
+      </div>
+      <div class="faq-i">
+        <div class="faq-q">What industries do you serve?</div>
+        <div class="faq-a">We work across manufacturing, FMCG, retail, e-commerce, pharma, and logistics &mdash; any enterprise with complex supply chain or data challenges.</div>
+      </div>
+      <div class="faq-i">
+        <div class="faq-q">Are you a certified Kinaxis and Databricks partner?</div>
+        <div class="faq-a">Yes. Simbus Technologies is a trusted Kinaxis implementation partner with 100+ projects delivered. We also have deep Databricks implementation expertise across multiple industries.</div>
+      </div>
+      <div class="faq-i">
+        <div class="faq-q">Do you provide ongoing support after implementation?</div>
+        <div class="faq-a">Absolutely. Our Application Maintenance &amp; Support (AMS) services ensure your Kinaxis and Databricks platforms continue to perform optimally with L1, L2, and L3 support coverage.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER — Logo, nav columns, contact info, copyright -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><img src="assets/image.png" alt="Simbus Technologies"></div>
+        <p class="footer-desc">A global consulting and technology partner helping enterprises modernize their supply chain and data ecosystems.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html">Kinaxis Maestro Services</a></li>
+          <li><a href="services.html">Databricks Services</a></li>
+          <li><a href="services.html">Supply Chain Planning</a></li>
+          <li><a href="services.html">Data Engineering</a></li>
+          <li><a href="services.html">AI &amp; Analytics</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:sales@simbustech.com">sales@simbustech.com</a></li>
+          <li><a href="tel:+918310047700">+91 8310047700</a></li>
+          <li><a href="contact.html">Bangalore, India</a></li>
+          <li><a href="contact.html">Atlanta, USA</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <ul><li><a href="privacy.html">Privacy Policy</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Simbus Technologies. All rights reserved. Bangalore &middot; Atlanta</div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- HEAD — Meta, Fonts, Stylesheet -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Resources — Simbus Technologies</title>
+  <meta name="description" content="Blogs, case studies, whitepapers on Kinaxis Maestro, Databricks and supply chain.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION — Sticky top bar, logo, links, CTA, hamburger -->
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <img src="assets/image.png" alt="Simbus Technologies">
+    </a>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">Who We Are</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="resources.html" class="active">Resources</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Talk to Experts</a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    <button class="nav-ham" aria-label="Open navigation menu" onclick="document.getElementById('navlinks').classList.toggle('open')">&#9776;</button>
+  </nav>
+
+  <!-- HERO — Dark blue, centered headline (no buttons on this page) -->
+  <section class="rh">
+    <div class="eyebrow" style="color:rgba(255,255,255,.65)">Resource Hub</div>
+    <h1>Insights, Case Studies &amp; Expertise</h1>
+    <p>Stay ahead in data engineering, Databricks, and Kinaxis Maestro with thought leadership, success stories, and actionable resources.</p>
+  </section>
+
+  <!-- BLOG — 6 cards with coloured top bars (auto-fit grid) -->
+  <section class="sec">
+    <div class="eyebrow">Latest Blogs</div>
+    <h2 class="sh2">Stay Ahead with Expert Insights</h2>
+    <p class="slead">Read our latest articles on data platforms, analytics, and supply chain innovation with practical tips, thought leadership, and implementation strategies.</p>
+    <div class="bg2">
+
+      <!-- Each bcard-top colour represents the article category -->
+      <div class="bcard">
+        <div class="bcard-top"></div><!-- default primary blue -->
+        <div class="bcard-body">
+          <div class="bmeta"><span class="bcat">Supply Chain</span><span class="btime">12 min read</span></div>
+          <h3>Optimizing Supply Chain Planning with Kinaxis Maestro</h3>
+          <p>Best practices for modular deployments and real-time orchestration in enterprise environments.</p>
+          <a href="contact.html">Read More &rarr;</a>
+        </div>
+      </div>
+
+      <div class="bcard">
+        <div class="bcard-top" style="background:#185FA5"></div>
+        <div class="bcard-body">
+          <div class="bmeta"><span class="bcat">Data Engineering</span><span class="btime">10 min read</span></div>
+          <h3>Accelerating Data Modernization with Databricks</h3>
+          <p>Learn how enterprises build scalable, high-performance data platforms using lakehouse architecture.</p>
+          <a href="contact.html">Read More &rarr;</a>
+        </div>
+      </div>
+
+      <div class="bcard">
+        <div class="bcard-top" style="background:#0F6E56"></div>
+        <div class="bcard-body">
+          <div class="bmeta"><span class="bcat">Data Engineering</span><span class="btime">8 min read</span></div>
+          <h3>Top 5 Challenges in Data Pipeline Optimization</h3>
+          <p>Proven approaches to reduce costs and increase efficiency in enterprise data pipelines.</p>
+          <a href="contact.html">Read More &rarr;</a>
+        </div>
+      </div>
+
+      <div class="bcard">
+        <div class="bcard-top" style="background:#7a4906"></div>
+        <div class="bcard-body">
+          <div class="bmeta"><span class="bcat">Data Governance</span><span class="btime">9 min read</span></div>
+          <h3>Driving Business Value Through Data Governance</h3>
+          <p>Strategies for secure, compliant, and trusted data ecosystems that deliver measurable business value.</p>
+          <a href="contact.html">Read More &rarr;</a>
+        </div>
+      </div>
+
+      <div class="bcard">
+        <div class="bcard-top" style="background:#3C3489"></div>
+        <div class="bcard-body">
+          <div class="bmeta"><span class="bcat">Analytics</span><span class="btime">7 min read</span></div>
+          <h3>Real-Time Analytics: The Competitive Advantage</h3>
+          <p>How leading enterprises are leveraging real-time data to outpace competition and delight customers.</p>
+          <a href="contact.html">Read More &rarr;</a>
+        </div>
+      </div>
+
+      <div class="bcard">
+        <div class="bcard-top" style="background:#993C1D"></div>
+        <div class="bcard-body">
+          <div class="bmeta"><span class="bcat">AI &amp; ML</span><span class="btime">11 min read</span></div>
+          <h3>AI-Powered Demand Forecasting in Supply Chain</h3>
+          <p>How machine learning is transforming demand planning accuracy and reducing inventory costs.</p>
+          <a href="contact.html">Read More &rarr;</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CASE STUDIES — 3 cards (Manufacturing / FMCG / E-Commerce) -->
+  <section class="sec sec-alt">
+    <div class="eyebrow">Case Studies</div>
+    <h2 class="sh2">Proven Results, Measurable Impact</h2>
+    <p class="slead">See how Simbus Technologies has helped organizations transform their data and supply chain operations.</p>
+    <div class="cs2">
+
+      <div class="csc">
+        <span class="csind">Manufacturing</span>
+        <h3>Global Manufacturing Company &mdash; Databricks Implementation</h3>
+        <div class="csr"><div class="cslbl">Challenge</div><div class="csval">Fragmented data pipelines causing slow insights</div></div>
+        <div class="csr"><div class="cslbl">Solution</div><div class="csval">Modular Databricks deployment &amp; pipeline optimization</div></div>
+        <div class="csr"><div class="cslbl">Outcome</div><div class="csval">40% faster reporting, improved decision-making</div></div>
+        <div class="csn">40%</div>
+        <div class="csnl">Faster Reporting</div>
+      </div>
+
+      <div class="csc">
+        <span class="csind">FMCG</span>
+        <h3>Leading FMCG Firm &mdash; Kinaxis Maestro Partial Implementation</h3>
+        <div class="csr"><div class="cslbl">Challenge</div><div class="csval">Slow S&amp;OP cycles and limited planning visibility</div></div>
+        <div class="csr"><div class="cslbl">Solution</div><div class="csval">Modular deployment &amp; scenario-based planning</div></div>
+        <div class="csr"><div class="cslbl">Outcome</div><div class="csval">30% improvement in planning accuracy and agility</div></div>
+        <div class="csn">30%</div>
+        <div class="csnl">Planning Accuracy</div>
+      </div>
+
+      <div class="csc">
+        <span class="csind">E-Commerce</span>
+        <h3>E-commerce Enterprise &mdash; Databricks AMS &amp; Platform Optimization</h3>
+        <div class="csr"><div class="cslbl">Challenge</div><div class="csval">High operational costs and performance issues</div></div>
+        <div class="csr"><div class="cslbl">Solution</div><div class="csval">Continuous support, cost monitoring, and tuning</div></div>
+        <div class="csr"><div class="cslbl">Outcome</div><div class="csval">25% cost reduction, improved pipeline reliability</div></div>
+        <div class="csn">25%</div>
+        <div class="csnl">Cost Reduction</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WHITEPAPERS — 3 download cards + newsletter signup -->
+  <section class="sec">
+    <div class="eyebrow">Whitepapers &amp; Guides</div>
+    <h2 class="sh2">Download Our Free Resources</h2>
+    <p class="slead">Unlock in-depth strategies, frameworks, and best practices to accelerate your data and supply chain transformation.</p>
+    <div class="wpg">
+      <div class="wpc">
+        <div class="wi">&#128216;</div>
+        <h3>Databricks Modern Data Platform Playbook</h3>
+        <p>A comprehensive guide to building scalable lakehouse architectures with Databricks.</p>
+        <a href="contact.html" class="btn-blue">Download Free &rarr;</a>
+      </div>
+      <div class="wpc">
+        <div class="wi">&#9889;</div>
+        <h3>Kinaxis Maestro Modular Deployment Guide</h3>
+        <p>Step-by-step framework for successful phased implementations of Kinaxis Maestro.</p>
+        <a href="contact.html" class="btn-blue">Download Free &rarr;</a>
+      </div>
+      <div class="wpc">
+        <div class="wi">&#128274;</div>
+        <h3>Data Governance &amp; Security Best Practices</h3>
+        <p>Actionable strategies for building secure, compliant, and governed data ecosystems.</p>
+        <a href="contact.html" class="btn-blue">Download Free &rarr;</a>
+      </div>
+    </div>
+
+    <!-- Newsletter signup — js/main.js handles submit feedback (no backend) -->
+    <div class="nl" id="newsletter">
+      <h3>Stay Informed. Make Smarter Decisions.</h3>
+      <p>Subscribe to our newsletter and get latest blogs, case studies, and guides delivered to your inbox.</p>
+      <div class="nl-f">
+        <input type="email" placeholder="Your email address">
+        <button type="button">Subscribe Now &rarr;</button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FOOTER — Logo, nav columns, contact info, copyright -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><img src="assets/image.png" alt="Simbus Technologies"></div>
+        <p class="footer-desc">A global consulting and technology partner helping enterprises modernize their supply chain and data ecosystems.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html">Kinaxis Maestro Services</a></li>
+          <li><a href="services.html">Databricks Services</a></li>
+          <li><a href="services.html">Supply Chain Planning</a></li>
+          <li><a href="services.html">Data Engineering</a></li>
+          <li><a href="services.html">AI &amp; Analytics</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:sales@simbustech.com">sales@simbustech.com</a></li>
+          <li><a href="tel:+918310047700">+91 8310047700</a></li>
+          <li><a href="contact.html">Bangalore, India</a></li>
+          <li><a href="contact.html">Atlanta, USA</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <ul><li><a href="privacy.html">Privacy Policy</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Simbus Technologies. All rights reserved. Bangalore &middot; Atlanta</div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>

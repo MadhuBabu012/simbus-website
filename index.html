@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- ============================================================
+     HEAD — Meta, Fonts, Stylesheet
+     ============================================================ -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Simbus Technologies — Simplifying Business</title>
+  <meta name="description" content="Specialist Kinaxis Maestro delivery partner. Better outcomes, lower cost, value-led Kinaxis delivery.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  
+
+  <!-- Skip navigation for keyboard users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ============================================================
+       NAVIGATION — Sticky top bar, logo, nav links, CTA, hamburger
+       ============================================================ -->
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <img src="assets/image.png" alt="Simbus Technologies">
+    </a>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">Who We Are</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Talk to Experts</a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    <button class="nav-ham" aria-label="Open navigation menu" onclick="document.getElementById('navlinks').classList.toggle('open')">&#9776;</button>
+  </nav>
+
+  <!-- ============================================================
+       HERO — Split layout: text left, supply chain graphic right
+       ============================================================ -->
+  <main id="main-content">
+
+  <section class="hero" aria-label="Homepage hero">
+
+    <!-- Left: Headline, description, CTA buttons, stats -->
+    <div>
+      <span class="h-ey">Specialist Kinaxis Delivery Partner</span>
+      <h1>Better Outcomes.<br><span>Lower Cost.</span><br>Value-Led Kinaxis Delivery.</h1>
+      <p class="hero-desc">We help mid-market and enterprise companies extract measurable business value from their Kinaxis investment &mdash; faster go-live, predictable cost, and ROI you can actually see.</p>
+      <div class="btn-group">
+        <a href="contact.html" class="btn-blue">Talk to Our Experts &rarr;</a>
+        <a href="services.html" class="btn-outline">Explore Our Services</a>
+      </div>
+      <!-- Inline stats row -->
+      <div class="hstats">
+        <div><div class="hstat-n">100%</div><div class="hstat-l">Client Satisfaction</div></div>
+        <div><div class="hstat-n">40+</div><div class="hstat-l">Certified Consultants</div></div>
+        <div><div class="hstat-n">100+</div><div class="hstat-l">Projects Delivered</div></div>
+        <div><div class="hstat-n">15+</div><div class="hstat-l">Years in Supply Chain</div></div>
+      </div>
+    </div>
+
+    <!-- Right: Supply chain planning flow diagram + KPI bars -->
+    <div class="hero-graphic">
+      <div class="sc-wrap">
+        <!-- Floating badge -->
+        <div class="sc-badge">Kinaxis Maestro Powered</div>
+
+        <!-- Live indicator -->
+        <div class="sc-live">
+          <div class="sc-dot"></div>
+          <span class="sc-livetxt">Live Planning Engine</span>
+        </div>
+
+        <div class="sc-title">Supply Chain Planning Flow</div>
+
+        <!-- Flow diagram nodes -->
+        <div class="sc-flow">
+          <div class="sc-row">
+            <div class="sc-node d"><span aria-hidden="true">&#128230;</span> Demand Sensing</div>
+            <div class="sc-arr" aria-hidden="true">&#8594;</div>
+            <div class="sc-node s"><span aria-hidden="true">&#127981;</span> Supply Planning</div>
+          </div>
+          <div class="sc-vl" aria-hidden="true"></div>
+          <div class="sc-row">
+            <div class="sc-node o"><span aria-hidden="true">&#9881;&#65039;</span> S&amp;OP Orchestration</div>
+            <div class="sc-arr" aria-hidden="true">&#8594;</div>
+            <div class="sc-node i"><span aria-hidden="true">&#128279;</span> ERP Integration</div>
+          </div>
+          <div class="sc-vl" aria-hidden="true"></div>
+          <div class="sc-row">
+            <div class="sc-node k" style="flex:1"><span aria-hidden="true">&#128202;</span> Value Realisation &amp; KPI Tracking</div>
+          </div>
+        </div>
+
+        <!-- KPI bar chart -->
+        <div class="sc-kpis" role="img" aria-label="KPI improvements: Forecast Accuracy +23%, Inventory Cost -18%, Planner Efficiency +31%">
+          <div class="sc-kpi" aria-hidden="true">
+            <div class="sc-bar-w"><div class="sc-bar" style="height:36px;background:#0E5A8A"></div></div>
+            <div class="sc-kval">+23%</div>
+            <div class="sc-klbl">Forecast Accuracy</div>
+          </div>
+          <div class="sc-kpi" aria-hidden="true">
+            <div class="sc-bar-w"><div class="sc-bar" style="height:26px;background:#1D9E75"></div></div>
+            <div class="sc-kval">-18%</div>
+            <div class="sc-klbl">Inventory Cost</div>
+          </div>
+          <div class="sc-kpi" aria-hidden="true">
+            <div class="sc-bar-w"><div class="sc-bar" style="height:42px;background:#7F77DD"></div></div>
+            <div class="sc-kval">+31%</div>
+            <div class="sc-klbl">Planner Efficiency</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ============================================================
+       TRUSTED PARTNER CAROUSEL — CSS marquee, pauses on hover
+       Duplicated items create seamless infinite loop
+       ============================================================ -->
+  <div class="carousel">
+    <div class="c-lbl">Trusted Partner Across</div>
+    <div class="c-track-w">
+      <div class="c-track">
+        <!-- First set -->
+        <div class="c-item"><div class="c-dot"></div>Aditya Birla Fashion &amp; Retail</div>
+        <div class="c-item"><div class="c-dot"></div>Britannia Industries</div>
+        <div class="c-item"><div class="c-dot"></div>Titan Company Ltd</div>
+        <div class="c-item"><div class="c-dot"></div>Reliance Retail</div>
+        <div class="c-item"><div class="c-dot"></div>Max Fashion</div>
+        <div class="c-item"><div class="c-dot"></div>Myntra</div>
+        <div class="c-item"><div class="c-dot"></div>Blackberrys</div>
+        <div class="c-item"><div class="c-dot"></div>Lifestyle</div>
+        <!-- Duplicate set for seamless loop (hidden from screen readers) -->
+        <div class="c-item" aria-hidden="true"><div class="c-dot"></div>Aditya Birla Fashion &amp; Retail</div>
+        <div class="c-item" aria-hidden="true"><div class="c-dot"></div>Britannia Industries</div>
+        <div class="c-item" aria-hidden="true"><div class="c-dot"></div>Titan Company Ltd</div>
+        <div class="c-item" aria-hidden="true"><div class="c-dot"></div>Reliance Retail</div>
+        <div class="c-item" aria-hidden="true"><div class="c-dot"></div>Max Fashion</div>
+        <div class="c-item" aria-hidden="true"><div class="c-dot"></div>Myntra</div>
+        <div class="c-item" aria-hidden="true"><div class="c-dot"></div>Blackberrys</div>
+        <div class="c-item" aria-hidden="true"><div class="c-dot"></div>Lifestyle</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       PROBLEM SECTION — 4 pain point cards + solution banner
+       ============================================================ -->
+  <section class="sec sec-alt">
+    <div class="eyebrow">The Problem</div>
+    <h2 class="sh2">Your Kinaxis Platform Should Be Delivering Measurable Results.</h2>
+    <p class="slead">If go-lives are stalling, users are reverting to spreadsheets, or the ROI you were promised hasn&apos;t materialised &mdash; you&apos;re not alone.</p>
+
+    <!-- 4 pain point cards -->
+    <div class="prob-grid">
+      <div class="card">
+        <div style="font-size:1.8rem;margin-bottom:10px" aria-hidden="true">&#9208;</div>
+        <h3 style="font-weight:700;color:#0a1929;margin-bottom:6px">Go-lives stalling</h3>
+        <p style="font-size:.85rem;color:#5a6e7e;line-height:1.6">Deployments dragging past deadlines with no clear path to resolution.</p>
+      </div>
+      <div class="card">
+        <div style="font-size:1.8rem;margin-bottom:10px" aria-hidden="true">&#128202;</div>
+        <h3 style="font-weight:700;color:#0a1929;margin-bottom:6px">Back to spreadsheets</h3>
+        <p style="font-size:.85rem;color:#5a6e7e;line-height:1.6">Planners abandoning the platform and reverting to the tools they know.</p>
+      </div>
+      <div class="card">
+        <div style="font-size:1.8rem;margin-bottom:10px" aria-hidden="true">&#128201;</div>
+        <h3 style="font-weight:700;color:#0a1929;margin-bottom:6px">ROI hasn&apos;t materialised</h3>
+        <p style="font-size:.85rem;color:#5a6e7e;line-height:1.6">The business case was promised but the numbers haven&apos;t appeared.</p>
+      </div>
+      <div class="card">
+        <div style="font-size:1.8rem;margin-bottom:10px" aria-hidden="true">&#128268;</div>
+        <h3 style="font-weight:700;color:#0a1929;margin-bottom:6px">Integration failures</h3>
+        <p style="font-size:.85rem;color:#5a6e7e;line-height:1.6">Broken ERP connections and unreliable data feeds undermining confidence.</p>
+      </div>
+    </div>
+
+    <!-- Solution banner -->
+    <div class="prob-banner">
+      <p>Simbus Technologies is a specialist Kinaxis delivery partner. We fix underperforming deployments, run world-class application support, and help organisations realise the full value of their Kinaxis investment.</p>
+      <a href="contact.html" class="btn-blue">Let&apos;s Fix It &rarr;</a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVICES SECTION — 3-column card grid
+       ============================================================ -->
+  <section class="sec">
+    <div class="center">
+      <div class="eyebrow">What We Do</div>
+      <h2 class="sh2">A Specialist Partner, Not a Generalist SI</h2>
+      <p class="slead">Unlike large SIs, we bring named senior consultants, transparent commercial models, and an outcome-linked approach from day one.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="card">
+        <div style="font-size:2rem;margin-bottom:13px" aria-hidden="true">&#128295;</div>
+        <h3 style="font-weight:700;color:#0a1929;margin-bottom:8px">Implementation Recovery</h3>
+        <p style="font-size:.875rem;color:#5a6e7e;line-height:1.66;margin-bottom:14px">We diagnose, remediate, and recover failed or stalled Kinaxis deployments with a fixed-price diagnostic and exit clauses that protect your downside.</p>
+        <a href="services.html" style="font-size:.85rem;font-weight:700;color:#0E5A8A;text-decoration:none">Learn More &rarr;</a>
+      </div>
+      <div class="card">
+        <div style="font-size:2rem;margin-bottom:13px" aria-hidden="true">&#128737;</div>
+        <h3 style="font-weight:700;color:#0a1929;margin-bottom:8px">Application Management</h3>
+        <p style="font-size:.875rem;color:#5a6e7e;line-height:1.66;margin-bottom:14px">Proactive AMS beyond break-fix. L2/L3 support, 24x7 P1 cover, monthly root cause analysis, and a shift-left strategy targeting 25% fewer L1 tickets.</p>
+        <a href="services.html" style="font-size:.85rem;font-weight:700;color:#0E5A8A;text-decoration:none">Learn More &rarr;</a>
+      </div>
+      <div class="card">
+        <div style="font-size:2rem;margin-bottom:13px" aria-hidden="true">&#128200;</div>
+        <h3 style="font-weight:700;color:#0a1929;margin-bottom:8px">Value Realisation</h3>
+        <p style="font-size:.875rem;color:#5a6e7e;line-height:1.66;margin-bottom:14px">Adoption audits, configuration corrections, and hands-on enablement tied to measurable KPIs &mdash; forecast accuracy, inventory reduction, planning efficiency.</p>
+        <a href="services.html" style="font-size:.85rem;font-weight:700;color:#0E5A8A;text-decoration:none">Learn More &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DIFFERENTIATORS — 6 numbered cards (3-col grid)
+       ============================================================ -->
+  <section class="sec sec-alt">
+    <div class="center">
+      <div class="eyebrow">Differentiators</div>
+      <h2 class="sh2">What Sets Us Apart</h2>
+      <p class="slead">Six reasons why outcome-focused companies choose Simbus over large SIs.</p>
+    </div>
+    <div class="diff-grid">
+      <div class="card">
+        <div class="diff-num">01</div>
+        <div style="font-size:1.5rem;margin-bottom:8px" aria-hidden="true">&#128100;</div>
+        <h4 style="font-weight:700;color:#0a1929;margin-bottom:6px">Named Senior Teams</h4>
+        <p style="font-size:.83rem;color:#5a6e7e;line-height:1.6">The team in your proposal is the team that delivers. No bait-and-switch with junior resources once you&apos;ve signed.</p>
+      </div>
+      <div class="card">
+        <div class="diff-num">02</div>
+        <div style="font-size:1.5rem;margin-bottom:8px" aria-hidden="true">&#128270;</div>
+        <h4 style="font-weight:700;color:#0a1929;margin-bottom:6px">Commercial Transparency</h4>
+        <p style="font-size:.83rem;color:#5a6e7e;line-height:1.6">Fixed-price options, transparent pricing, and exit clauses that protect your downside. No hidden costs.</p>
+      </div>
+      <div class="card">
+        <div class="diff-num">03</div>
+        <div style="font-size:1.5rem;margin-bottom:8px" aria-hidden="true">&#9889;</div>
+        <h4 style="font-weight:700;color:#0a1929;margin-bottom:6px">Speed to Value</h4>
+        <p style="font-size:.83rem;color:#5a6e7e;line-height:1.6">We work in weeks, not quarters. Our rapid diagnostic approach gets you to tangible results faster.</p>
+      </div>
+      <div class="card">
+        <div class="diff-num">04</div>
+        <div style="font-size:1.5rem;margin-bottom:8px" aria-hidden="true">&#127919;</div>
+        <h4 style="font-weight:700;color:#0a1929;margin-bottom:6px">Post-Go-Live ROI Accountability</h4>
+        <p style="font-size:.83rem;color:#5a6e7e;line-height:1.6">Engagements tied to measurable KPIs: forecast accuracy, inventory reduction, planning efficiency.</p>
+      </div>
+      <div class="card">
+        <div class="diff-num">05</div>
+        <div style="font-size:1.5rem;margin-bottom:8px" aria-hidden="true">&#128311;</div>
+        <h4 style="font-weight:700;color:#0a1929;margin-bottom:6px">Pure-Play Focus</h4>
+        <p style="font-size:.83rem;color:#5a6e7e;line-height:1.6">We only work with Kinaxis and Databricks. 40+ certified consultants with deep module expertise.</p>
+      </div>
+      <div class="card">
+        <div class="diff-num">06</div>
+        <div style="font-size:1.5rem;margin-bottom:8px" aria-hidden="true">&#129309;</div>
+        <h4 style="font-weight:700;color:#0a1929;margin-bottom:6px">Independent Advice</h4>
+        <p style="font-size:.83rem;color:#5a6e7e;line-height:1.6">We have no co-investment relationship with Kinaxis. Our only obligation is to your outcome.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STATS BAND — Dark navy background, 4 key metrics
+       ============================================================ -->
+  <section class="stats-band" aria-label="By the numbers">
+    <div class="eyebrow">By The Numbers</div>
+    <h2 class="sh2">Outcomes That Speak for Themselves</h2>
+    <div class="stats-row">
+      <div><div class="stat-big">100%</div><div class="stat-lbl">Client Satisfaction</div></div>
+      <div><div class="stat-big">40+</div><div class="stat-lbl">Certified Consultants</div></div>
+      <div><div class="stat-big">100+</div><div class="stat-lbl">Projects Delivered</div></div>
+      <div><div class="stat-big">15+</div><div class="stat-lbl">Years in Supply Chain</div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TEAM SECTION — 6 member cards with initial avatars
+       ============================================================ -->
+  <section class="sec">
+    <div class="center">
+      <div class="eyebrow">The Team</div>
+      <h2 class="sh2">Senior Consultants. Named and Committed.</h2>
+      <p class="slead">The consultants you meet during the proposal process are the consultants who deliver your project. No exceptions.</p>
+    </div>
+    <div class="team-grid">
+      <div class="card center">
+        <div class="av">KK</div>
+        <h4 style="font-size:.9rem;font-weight:700;color:#0a1929;margin-bottom:3px">Krishna Kumar R.</h4>
+        <div class="trole">CEO</div>
+        <p style="font-size:.875rem;color:#6a7e8e;line-height:1.55">Founder leading Simbus with a focus on value-led Kinaxis delivery and client outcomes.</p>
+      </div>
+      <div class="card center">
+        <div class="av">RR</div>
+        <h4 style="font-size:.9rem;font-weight:700;color:#0a1929;margin-bottom:3px">Rajith Rajagopal</h4>
+        <div class="trole">CRO</div>
+        <p style="font-size:.875rem;color:#6a7e8e;line-height:1.55">Drives growth and client partnerships, ensuring commercial transparency.</p>
+      </div>
+      <div class="card center">
+        <div class="av">GK</div>
+        <h4 style="font-size:.9rem;font-weight:700;color:#0a1929;margin-bottom:3px">Govinda R Kadekar</h4>
+        <div class="trole">VP &mdash; Finance</div>
+        <p style="font-size:.875rem;color:#6a7e8e;line-height:1.55">Oversees financial strategy underpinning Simbus&apos;s predictable commercials.</p>
+      </div>
+      <div class="card center">
+        <div class="av">AC</div>
+        <h4 style="font-size:.9rem;font-weight:700;color:#0a1929;margin-bottom:3px">Anil C</h4>
+        <div class="trole">Business Head</div>
+        <p style="font-size:.875rem;color:#6a7e8e;line-height:1.55">Leads business development and delivery across key accounts.</p>
+      </div>
+      <div class="card center">
+        <div class="av">BM</div>
+        <h4 style="font-size:.9rem;font-weight:700;color:#0a1929;margin-bottom:3px">Bharathi M</h4>
+        <div class="trole">SCM Head</div>
+        <p style="font-size:.875rem;color:#6a7e8e;line-height:1.55">Drives Kinaxis delivery excellence across every engagement.</p>
+      </div>
+      <div class="card center">
+        <div class="av">RF</div>
+        <h4 style="font-size:.9rem;font-weight:700;color:#0a1929;margin-bottom:3px">Royston Fernandes</h4>
+        <div class="trole">Head of Pre-Sales</div>
+        <p style="font-size:.875rem;color:#6a7e8e;line-height:1.55">Leads pre-sales strategy, shaping the right solution before a line of code is written.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA SECTION — Dark blue background, final call to action
+       ============================================================ -->
+  <section class="cta-dark">
+    <div class="eyebrow">Ready to See Real ROI?</div>
+    <h2 class="sh2">Stop Accepting an Underperforming Kinaxis Investment.</h2>
+    <p class="slead">Whether you need a recovery diagnostic, ongoing AMS, or an outcome-linked value programme &mdash; we can help. Let&apos;s talk in plain terms about what&apos;s possible.</p>
+    <div class="btn-group" style="justify-content:center">
+      <a href="contact.html" class="btn-white">Talk to Our Experts &rarr;</a>
+      <a href="services.html" class="btn-wout">View Our Services</a>
+    </div>
+  </section>
+
+  </main><!-- /#main-content -->
+
+  <!-- ============================================================
+       FOOTER — Logo, nav columns, contact info, copyright
+       ============================================================ -->
+  <footer>
+    <div class="footer-grid">
+
+      <!-- Brand column -->
+      <div>
+        <div class="footer-logo">
+          <img src="assets/image.png" alt="Simbus Technologies">
+        </div>
+        <p class="footer-desc">A global consulting and technology partner helping enterprises modernize their supply chain and data ecosystems.</p>
+      </div>
+
+      <!-- Quick links -->
+      <div class="footer-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Services links -->
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html">Kinaxis Maestro Services</a></li>
+          <li><a href="services.html">Databricks Services</a></li>
+          <li><a href="services.html">Supply Chain Planning</a></li>
+          <li><a href="services.html">Data Engineering</a></li>
+          <li><a href="services.html">AI &amp; Analytics</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact links -->
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:sales@simbustech.com">sales@simbustech.com</a></li>
+          <li><a href="tel:+918310047700">+91 8310047700</a></li>
+          <li><a href="contact.html">Bangalore, India</a></li>
+          <li><a href="contact.html">Atlanta, USA</a></li>
+        </ul>
+      </div>
+
+      <!-- Legal -->
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="footer-bottom">&copy; 2026 Simbus Technologies. All rights reserved. Bangalore &middot; Atlanta</div>
+  </footer>
+
+  <!-- ============================================================
+       SCRIPTS — Shared JS: nav toggle, scroll-reveal, form handlers
+       ============================================================ -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
