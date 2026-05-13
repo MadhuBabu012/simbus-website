@@ -327,6 +327,16 @@ nav {
 }
 .btn-outline:hover { background: rgba(14, 90, 138, 0.07); }
 
+/* btn-outline on dark hero background */
+.hero .btn-outline {
+  color: rgba(200, 220, 240, 0.9);
+  border-color: rgba(74, 159, 212, 0.45);
+}
+.hero .btn-outline:hover {
+  background: rgba(74, 159, 212, 0.12);
+  border-color: rgba(74, 159, 212, 0.7);
+}
+
 /* Solid white (on dark bg) */
 .btn-white {
   background: #fff;
@@ -605,18 +615,74 @@ footer {
 
 /* 13a. Hero Split Layout */
 .hero {
-  background: linear-gradient(135deg, #e8f4fd, #d6e9f8 50%, #edf6ff);
+  background: #060d18;
+  background-image:
+    radial-gradient(circle, rgba(14,90,138,0.18) 1px, transparent 1px);
+  background-size: 28px 28px;
   padding: 86px 5% 80px;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 64px;
   align-items: center;
+  position: relative;
+  overflow: hidden;
 }
+
+/* Blue glow orb — top left */
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -140px;
+  left: -100px;
+  width: 620px;
+  height: 620px;
+  background: radial-gradient(circle, rgba(14,90,138,0.42) 0%, transparent 68%);
+  pointer-events: none;
+  animation: orb-drift 9s ease-in-out infinite;
+}
+
+/* Purple glow orb — bottom right */
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -120px;
+  right: -80px;
+  width: 520px;
+  height: 520px;
+  background: radial-gradient(circle, rgba(127,119,221,0.28) 0%, transparent 68%);
+  pointer-events: none;
+  animation: orb-drift 12s ease-in-out infinite reverse;
+}
+
+@keyframes orb-drift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33%       { transform: translate(30px, -20px) scale(1.05); }
+  66%       { transform: translate(-20px, 30px) scale(0.97); }
+}
+
+@keyframes shimmer-text {
+  0%   { background-position: 0% 50%; }
+  100% { background-position: 300% 50%; }
+}
+
+@keyframes hero-fade-up {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Staggered entrance for hero text children */
+.hero > div:first-child > .h-ey       { animation: hero-fade-up .6s ease forwards; animation-delay: .05s; opacity: 0; }
+.hero > div:first-child > h1           { animation: hero-fade-up .6s ease forwards; animation-delay: .2s;  opacity: 0; }
+.hero > div:first-child > .hero-desc   { animation: hero-fade-up .6s ease forwards; animation-delay: .35s; opacity: 0; }
+.hero > div:first-child > .btn-group   { animation: hero-fade-up .6s ease forwards; animation-delay: .5s;  opacity: 0; }
+.hero > div:first-child > .hstats      { animation: hero-fade-up .6s ease forwards; animation-delay: .65s; opacity: 0; }
+.hero-graphic                          { animation: hero-fade-up .7s ease forwards; animation-delay: .4s;  opacity: 0; }
 
 .h-ey {
   display: inline-block;
-  background: rgba(14, 90, 138, 0.1);
-  color: var(--clr-primary);
+  background: rgba(74, 159, 212, 0.14);
+  border: 1px solid rgba(74, 159, 212, 0.35);
+  color: #5ab5e8;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.09em;
@@ -629,18 +695,23 @@ footer {
 .hero h1 {
   font-size: clamp(1.9rem, 3.4vw, 3rem);
   font-weight: 800;
-  color: var(--clr-heading);
+  color: #e8f4ff;
   line-height: 1.14;
   margin-bottom: 18px;
 }
 
 .hero h1 span {
-  color: var(--clr-primary);
+  background: linear-gradient(90deg, #4fa3e0, #7F77DD, #0E5A8A, #4fa3e0);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer-text 5s linear infinite;
 }
 
 .hero-desc {
   font-size: 1.02rem;
-  color: #4a5e70;
+  color: rgba(200, 220, 240, 0.75);
   max-width: 520px;
   line-height: 1.78;
   margin-bottom: 32px;
@@ -656,13 +727,13 @@ footer {
 .hstat-n {
   font-size: 1.65rem;
   font-weight: 800;
-  color: var(--clr-primary);
+  color: #fff;
   line-height: 1;
 }
 
 .hstat-l {
   font-size: 0.74rem;
-  color: #7a8fa0;
+  color: rgba(160, 190, 210, 0.7);
   margin-top: 3px;
 }
 
@@ -670,25 +741,26 @@ footer {
 .sc-wrap {
   max-width: 460px;
   margin: 0 auto;
-  background: #fff;
+  background: rgba(10, 20, 36, 0.85);
   border-radius: var(--radius-xl);
-  border: 1px solid #b8d8f0;
+  border: 1px solid rgba(74, 159, 212, 0.3);
   padding: 28px;
-  box-shadow: 0 8px 48px rgba(14, 90, 138, 0.13);
+  box-shadow: 0 8px 60px rgba(14, 90, 138, 0.45), 0 0 0 1px rgba(74, 159, 212, 0.12), inset 0 1px 0 rgba(255,255,255,0.05);
   position: relative;
+  backdrop-filter: blur(12px);
 }
 
 .sc-badge {
   position: absolute;
   top: -13px;
   right: 20px;
-  background: var(--clr-primary);
+  background: linear-gradient(90deg, #0E5A8A, #7F77DD);
   color: #fff;
   font-size: 0.68rem;
   font-weight: 700;
   padding: 5px 13px;
   border-radius: 20px;
-  box-shadow: 0 3px 14px rgba(14, 90, 138, 0.3);
+  box-shadow: 0 3px 20px rgba(127, 119, 221, 0.5);
 }
 
 .sc-live {
@@ -714,7 +786,7 @@ footer {
 
 .sc-livetxt {
   font-size: 0.68rem;
-  color: #0F6E56;
+  color: #3dba88;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -723,7 +795,7 @@ footer {
 .sc-title {
   font-size: 0.68rem;
   font-weight: 700;
-  color: var(--clr-primary);
+  color: #5ab5e8;
   text-transform: uppercase;
   letter-spacing: 0.07em;
   margin-bottom: 16px;
@@ -744,14 +816,14 @@ footer {
   border: 1px solid;
 }
 
-.sc-node.d { background: #e2f1fc; border-color: #a5cef0; color: #185FA5; }
-.sc-node.s { background: #e0f5ec; border-color: #98dfc6; color: #0F6E56; }
-.sc-node.o { background: #faebd6; border-color: #f5bf6a; color: #7a4906; }
-.sc-node.i { background: #eeeafc; border-color: #c0baf0; color: #3C3489; }
-.sc-node.k { background: #fdece6; border-color: #f3a888; color: #993C1D; }
+.sc-node.d { background: #0e2236; border-color: #1e4060; color: #5aaae0; }
+.sc-node.s { background: #0e2820; border-color: #1a4832; color: #3dba88; }
+.sc-node.o { background: #2a1e08; border-color: #5a3800; color: #d4a040; }
+.sc-node.i { background: #1a1640; border-color: #3a3480; color: #9090e0; }
+.sc-node.k { background: #1e1008; border-color: #4a2010; color: #e07050; }
 
-.sc-arr { color: #9ab; font-size: 0.82rem; flex-shrink: 0; }
-.sc-vl  { width: 1px; height: 12px; border-left: 1px dashed #a0c4e0; margin: 0 auto; }
+.sc-arr { color: rgba(74,159,212,0.5); font-size: 0.82rem; flex-shrink: 0; }
+.sc-vl  { width: 1px; height: 12px; border-left: 1px dashed rgba(74,159,212,0.3); margin: 0 auto; }
 
 .sc-kpis {
   display: grid;
@@ -759,14 +831,14 @@ footer {
   gap: 8px;
   margin-top: 14px;
   padding-top: 14px;
-  border-top: 1px solid #d8edf8;
+  border-top: 1px solid rgba(74,159,212,0.18);
 }
 
 .sc-kpi   { text-align: center; }
 .sc-bar-w { height: 44px; display: flex; align-items: flex-end; justify-content: center; }
 .sc-bar   { width: 28px; border-radius: 4px 4px 0 0; }
-.sc-kval  { font-size: 0.78rem; font-weight: 800; color: var(--clr-heading); margin-top: 3px; }
-.sc-klbl  { font-size: 0.63rem; color: #8a9aaa; margin-top: 1px; line-height: 1.3; }
+.sc-kval  { font-size: 0.78rem; font-weight: 800; color: #e8f4ff; margin-top: 3px; }
+.sc-klbl  { font-size: 0.63rem; color: rgba(160,190,210,0.6); margin-top: 1px; line-height: 1.3; }
 
 /* 13c. Trusted Partner Carousel */
 .carousel {
@@ -1801,28 +1873,7 @@ footer {
 [data-theme="dark"] .nav-links a.active,
 [data-theme="dark"] .nav-links a:hover { color: #fff; }
 
-/* ── Hero ── */
-[data-theme="dark"] .hero {
-  background: linear-gradient(135deg, #0d1a28, #102030 50%, #0f1e2e);
-}
-[data-theme="dark"] .h-ey {
-  background: rgba(74, 159, 212, 0.18);
-  color: #5ab5e8;
-}
-[data-theme="dark"] .hstat-l { color: var(--clr-text-muted); }
-
-/* Supply chain graphic */
-[data-theme="dark"] .sc-wrap {
-  background: #131f2e;
-  border-color: var(--clr-border);
-  box-shadow: 0 8px 48px rgba(0, 0, 0, 0.45);
-}
-[data-theme="dark"] .sc-livetxt { color: #3dba88; }
-[data-theme="dark"] .sc-node.d { background: #0e2236; border-color: #1e4060; color: #5aaae0; }
-[data-theme="dark"] .sc-node.s { background: #0e2820; border-color: #1a4832; color: #3dba88; }
-[data-theme="dark"] .sc-node.o { background: #2a1e08; border-color: #5a3800; color: #d4a040; }
-[data-theme="dark"] .sc-node.i { background: #1a1640; border-color: #3a3480; color: #9090e0; }
-[data-theme="dark"] .sc-node.k { background: #2a1008; border-color: #5a2010; color: #e06040; }
+/* ── Hero — always dark, no overrides needed ── */
 
 /* ── Cards & containers ── */
 [data-theme="dark"] .card,
