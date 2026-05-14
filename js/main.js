@@ -30,17 +30,121 @@
       });
     }
 
-  /* ── Mobile nav toggle ── */
+  /* ── Mobile nav toggle + draggable hamburger ── */
     var ham = document.querySelector('.nav-ham');
     var nav = document.getElementById('navlinks');
     if (ham && nav) {
+      var hamDragging = false;
+      var hamLastWasDrag = false;
+      var hamDragStartX, hamDragStartY, hamInitLeft, hamInitTop;
+
+      function restoreHamPos() {
+        if (window.innerWidth > 960) return;
+        var saved = JSON.parse(localStorage.getItem('simbus-ham-pos') || 'null');
+        if (saved) {
+          var x = Math.min(saved.x, window.innerWidth - ham.offsetWidth - 4);
+          var y = Math.min(saved.y, window.innerHeight - ham.offsetHeight - 4);
+          ham.style.cssText += ';position:fixed;right:auto;bottom:auto;margin:0;left:' + Math.max(4, x) + 'px;top:' + Math.max(4, y) + 'px;z-index:9999';
+        }
+      }
+      restoreHamPos();
+
+      function duringDrag(clientX, clientY) {
+        var dx = clientX - hamDragStartX;
+        var dy = clientY - hamDragStartY;
+        if (!hamDragging && Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
+        /* First movement past threshold — detach from layout now */
+        if (!hamDragging) {
+          ham.style.position = 'fixed';
+          ham.style.left = hamInitLeft + 'px';
+          ham.style.top = hamInitTop + 'px';
+          ham.style.right = 'auto';
+          ham.style.bottom = 'auto';
+          ham.style.margin = '0';
+          ham.style.zIndex = '9999';
+          hamDragging = true;
+        }
+        ham.style.cursor = 'grabbing';
+        var newLeft = Math.max(4, Math.min(window.innerWidth - ham.offsetWidth - 4, hamInitLeft + dx));
+        var newTop = Math.max(4, Math.min(window.innerHeight - ham.offsetHeight - 4, hamInitTop + dy));
+        ham.style.left = newLeft + 'px';
+        ham.style.top = newTop + 'px';
+      }
+
+      function endDrag(e) {
+        ham.style.cursor = '';
+        if (hamDragging) {
+          hamLastWasDrag = true;
+          localStorage.setItem('simbus-ham-pos', JSON.stringify({
+            x: parseInt(ham.style.left),
+            y: parseInt(ham.style.top)
+          }));
+          if (e) e.preventDefault(); /* suppress synthetic click on touch */
+        }
+        hamDragging = false;
+      }
+
+      /* Touch — capture start position without touching layout */
+      ham.addEventListener('touchstart', function (e) {
+        if (window.innerWidth <= 960) {
+          hamDragStartX = e.touches[0].clientX;
+          hamDragStartY = e.touches[0].clientY;
+          var rect = ham.getBoundingClientRect();
+          hamInitLeft = rect.left;
+          hamInitTop = rect.top;
+        }
+      }, { passive: true });
+
+      ham.addEventListener('touchmove', function (e) {
+        if (window.innerWidth <= 960) {
+          e.preventDefault(); /* must be before threshold check so browser never starts scrolling */
+          duringDrag(e.touches[0].clientX, e.touches[0].clientY);
+        }
+      }, { passive: false });
+
+      ham.addEventListener('touchend', function (e) { endDrag(e); }, { passive: false });
+
+      /* Mouse (for testing on desktop) */
+      ham.addEventListener('mousedown', function (e) {
+        if (window.innerWidth <= 960) {
+          hamDragStartX = e.clientX;
+          hamDragStartY = e.clientY;
+          var rect = ham.getBoundingClientRect();
+          hamInitLeft = rect.left;
+          hamInitTop = rect.top;
+          function onMove(ev) { duringDrag(ev.clientX, ev.clientY); }
+          function onUp() {
+            endDrag(null);
+            document.removeEventListener('mousemove', onMove);
+            document.removeEventListener('mouseup', onUp);
+          }
+          document.addEventListener('mousemove', onMove);
+          document.addEventListener('mouseup', onUp);
+        }
+      });
+
+      /* Click — toggle nav (skip if a drag just ended) */
       ham.addEventListener('click', function () {
+        if (hamLastWasDrag) { hamLastWasDrag = false; return; }
         nav.classList.toggle('open');
       });
-      // Close on outside click
+
+      /* Close on outside click */
       document.addEventListener('click', function (e) {
         if (!ham.contains(e.target) && !nav.contains(e.target)) {
           nav.classList.remove('open');
+        }
+      });
+
+      /* Reset fixed position when switching to desktop */
+      window.addEventListener('resize', function () {
+        if (window.innerWidth > 960) {
+          ham.style.position = '';
+          ham.style.left = '';
+          ham.style.top = '';
+          ham.style.right = '';
+          ham.style.bottom = '';
+          ham.style.margin = '';
         }
       });
     }
