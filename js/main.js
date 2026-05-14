@@ -45,6 +45,20 @@
       });
     }
 
+    /* ── Mobile nav dropdown ── */
+    var dropdowns = document.querySelectorAll('.nav-dropdown');
+    dropdowns.forEach(function (dd) {
+      var toggle = dd.querySelector('a');
+      if (toggle) {
+        toggle.addEventListener('click', function (e) {
+          if (window.innerWidth <= 960 && nav && nav.classList.contains('open')) {
+            e.preventDefault();
+            dd.classList.toggle('open');
+          }
+        });
+      }
+    });
+
     /* ── Smooth-scroll anchor links ── */
     document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
       anchor.addEventListener('click', function (e) {
