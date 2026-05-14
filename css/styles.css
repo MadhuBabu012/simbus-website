@@ -293,6 +293,59 @@ nav {
   line-height: 1;
 }
 
+/* Dropdown */
+.nav-dropdown { position: relative; }
+
+.nav-arr {
+  font-size: 0.65rem;
+  display: inline-block;
+  transition: transform 0.2s;
+  margin-left: 2px;
+  opacity: 0.7;
+}
+
+.nav-submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--clr-primary-dark);
+  border-radius: var(--radius-md);
+  list-style: none;
+  min-width: 210px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
+  padding: 10px 0 6px;
+  z-index: 300;
+}
+
+.nav-submenu li { list-style: none; }
+
+.nav-submenu li a {
+  display: block;
+  padding: 10px 20px;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.85) !important;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s;
+  text-decoration: none;
+}
+
+.nav-submenu li a:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff !important;
+}
+
+.nav-dropdown:hover .nav-submenu,
+.nav-dropdown:focus-within .nav-submenu {
+  display: block;
+}
+
+.nav-dropdown:hover .nav-arr {
+  transform: rotate(180deg);
+  opacity: 1;
+}
+
 
 /* ================================================================
    05. BUTTONS
@@ -1681,6 +1734,34 @@ footer {
 
   .nav-links.open { display: flex; }
   .nav-ham { display: block; }
+
+  /* Mobile dropdown — override desktop positioning */
+  .nav-submenu {
+    position: static;
+    transform: none;
+    box-shadow: none;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: var(--radius-sm);
+    min-width: auto;
+    padding: 0;
+    margin-top: 4px;
+  }
+
+  .nav-submenu::before { display: none; }
+
+  .nav-submenu li a {
+    padding: 8px 12px 8px 28px;
+    font-size: 0.82rem;
+  }
+
+  /* Hide dropdown on hover on mobile — use .open class instead */
+  .nav-dropdown:hover .nav-submenu,
+  .nav-dropdown:focus-within .nav-submenu {
+    display: none;
+  }
+
+  .nav-dropdown.open .nav-submenu { display: block; }
+  .nav-dropdown.open .nav-arr { transform: rotate(180deg); opacity: 1; }
 
   /* Grids → single column */
   .ag, .cag, .d3g { grid-template-columns: 1fr; }

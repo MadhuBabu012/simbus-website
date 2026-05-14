@@ -5,27 +5,32 @@ Static website for Simbus Technologies Pvt Ltd. Pure HTML/CSS/JS — no framewor
 
 ## File Structure
 ```
-index.html        Home page
-about.html        About page
-services.html     Services page
-careers.html      Careers page
-resources.html    Resources page
-contact.html      Contact page
-css/styles.css    Single unified stylesheet (all pages share this)
-js/main.js        Single shared JS file (all pages share this)
-assets/image.png  White Simbus logo (nav + footer)
-PROJECT.md        Full project spec, CSS class reference, changelog
-CLAUDE.md         This file
+index.html          Home page
+about.html          About page
+services.html       Services overview page (Kinaxis + Databricks combined)
+kinaxis.html        Kinaxis Maestro dedicated service page
+databricks.html     Databricks dedicated service page
+careers.html        Careers page
+resources.html      Resources page
+contact.html        Contact page
+css/styles.css      Single unified stylesheet (all pages share this)
+js/main.js          Single shared JS file (all pages share this)
+assets/image.png    White Simbus logo (nav + footer)
+PROJECT.md          Full project spec, CSS class reference, changelog
+CLAUDE.md           This file
 ```
 
 ## Key Conventions
 
 ### When editing HTML
-- All 6 HTML files share the same nav and footer — if you change one, apply to ALL 6
+- All 8 HTML files share the same nav and footer — if you change one, apply to ALL 8
 - Stylesheet link: `<link rel="stylesheet" href="css/styles.css">` (not root-level)
 - Script tag: `<script src="js/main.js"></script>` before `</body>`
 - Logo: `<img src="assets/image.png">` (not base64, not external URL)
 - Dark mode toggle button `#themeToggle` must be present in every nav
+- The "Services" nav item is a dropdown (`<li class="nav-dropdown">`) — do NOT replace it with a plain link
+- On services.html, kinaxis.html, and databricks.html the dropdown toggle carries `class="active"`
+- Footer "Services" column: Kinaxis Maestro → `kinaxis.html`, Databricks → `databricks.html`
 
 ### When editing CSS
 - All styles live in `css/styles.css` — no inline `<style>` blocks
@@ -37,6 +42,7 @@ CLAUDE.md         This file
 - All JS lives in `js/main.js` — no inline `<script>` blocks
 - Theme toggle logic reads/writes `localStorage` key `simbus-theme`
 - Contact form and newsletter submit are visual-only (no backend connected)
+- Mobile dropdown uses `.nav-dropdown.open` toggled by JS — desktop uses CSS `:hover`/`:focus-within`
 
 ### When fixing paths
 - Always check ALL 6 HTML files for the same broken pattern — never fix just one
